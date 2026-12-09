@@ -1,20 +1,20 @@
 {
-  "name": "plexapi",
-  "package": "PlexAPI",
-  "version": "1.0.0",
-  "title": "مكتبة plexapi — مكتبة plexapi للغة APL للغة APL",
-  "description": "مكتبة plexapi للغة APL. كلمات عربية للغة APL تلف حزمة plexapi.",
-  "entry": "plexapi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PlexAPI"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "plexapi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-plexapi"
+ "name": "plexapi",
+ "package": "PlexAPI",
+ "version": "1.0.0",
+ "title": "مكتبة plexapi للغة APL",
+ "description": "مكتبة plexapi للغة APL. كلمات عربية للغة APL تلف حزمة plexapi.",
+ "entry": "plexapi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PlexAPI"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "plexapi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-plexapi"
 }
