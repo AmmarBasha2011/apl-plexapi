@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة plexapi للغة APL
 
 مكتبة plexapi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `plexapi`.
